@@ -322,6 +322,22 @@
       }
     },
     {
+      "name": "Nimb",
+      "link": "https://apps.apple.com/app/nimb/id6835415042",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "ios"
+      ],
+      "description": {
+        "en": "Free Xray-based client for iPhone and iPad, no ads or accounts",
+        "zh": "免费的 iPhone 和 iPad Xray 客户端，无广告、无需账号",
+        "ru": "Бесплатный клиент на Xray для iPhone и iPad, без рекламы и аккаунтов",
+        "fa": "کلاینت رایگان مبتنی بر Xray برای آیفون و آی‌پد، بدون تبلیغات و حساب کاربری"
+      }
+    },
+    {
       "name": "Pharos Pro",
       "link": "https://apps.apple.com/app/pharos-pro/id1456610173",
       "types": [
