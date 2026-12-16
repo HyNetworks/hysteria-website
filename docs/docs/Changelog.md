@@ -4,6 +4,21 @@ hide:
   - navigation
 ---
 
+## 2.14.1
+
+- The `direct` outbound now reuses the resolved IP address for consecutive UDP packets to the same destination. Repeated DNS lookups could send packets from the same UDP session to different IP addresses
+- Fixed unnecessary client reconnects when the QUIC stream limit is reached
+- Fixed client connection timeouts on IPv4-only interfaces such as Linux GRE tunnels
+- Fixed handling of bracketed IPv6 addresses without an explicit port (e.g. `[2001:db8::1]`) in server addresses, share links, DNS resolvers and HTTP outbounds. The default port is now applied correctly
+- Fixed hangs in some applications, including Claude Code on Linux x86-64, when using Hysteria's HTTP proxy
+- Fixed [legacy ACL rules](advanced/ACL.md#legacy-syntax) rejecting outbound names containing hyphens
+- [Masquerade](advanced/Full-Server-Config.md#masquerade) in `string` and `file` modes now returns `405 Method Not Allowed` for HTTP `CONNECT` requests to avoid false reports of an open proxy
+- Fixed resource leaks after failed authentication and when closing port-hopping connections
+- Fixed a possible crash when shutting down SOCKS5 and HTTP proxies sharing the same port
+- Fixed a possible crash when a UDP message required more than 255 fragments
+- Fixed an integer overflow when parsing very large bandwidth limits
+- Various dependency updates
+
 ## 2.14.0
 
 - Switched [ACL](advanced/ACL.md) to a new engine based on [expr](https://expr-lang.org/)

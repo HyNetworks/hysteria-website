@@ -4,6 +4,21 @@ hide:
   - navigation
 ---
 
+## 2.14.1
+
+- 修复 `direct` 出站对发往同一目标的每个 UDP 包都重复解析域名的问题。重复解析可能导致同一 UDP 会话的数据包被发送到不同的 IP 地址
+- 修复达到 QUIC 并发流数量上限时客户端不必要的重连
+- 修复客户端在仅支持 IPv4 的网络接口（如 Linux GRE 隧道）上连接超时的问题
+- 修复服务器地址、分享链接、DNS 解析器和 HTTP 出站中，带方括号但未指定端口的 IPv6 地址（如 `[2001:db8::1]`）无法正确使用默认端口的问题
+- 修复部分应用（如 Linux x86-64 上的 Claude Code）使用 Hysteria 的 HTTP 代理时可能卡住的问题
+- 修复[旧版 ACL 规则](advanced/ACL.md#legacy-syntax)无法使用带连字符的出站名称的问题
+- [伪装](advanced/Full-Server-Config.md#masquerade)的 `string` 和 `file` 模式现在对 HTTP `CONNECT` 请求返回 `405 Method Not Allowed`，避免被误判为开放代理
+- 修复验证失败以及关闭端口跳跃连接时可能出现的资源泄漏
+- 修复关闭共用同一端口的 SOCKS5 和 HTTP 代理时可能发生的崩溃
+- 修复单个 UDP 消息需要分成超过 255 个片段时可能发生的崩溃
+- 修复解析过大的带宽限制值时可能发生的整数溢出
+- 若干依赖更新
+
 ## 2.14.0
 
 - [ACL](advanced/ACL.md) 改用基于 [expr](https://expr-lang.org/) 的全新引擎
