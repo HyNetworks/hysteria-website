@@ -10,8 +10,7 @@ hide:
 <div class="spcard">
     <img class="skip-lightbox" src="/assets/artworks/stickerpack.png" alt="بسته استیکر">
     <div class="spcard-content">
-        <p class="spcard-title">بسته استیکر رسمی ما منتشر شد!</p>
-        <p class="spcard-text">آیاها هیدری نه تنها اینجاست تا به شما در دور زدن فایروال‌ها کمک کند، بلکه حس ناز بودن فوق‌العاده‌ای را نیز به چت‌های شما می‌آورد.</p>
+        <p class="spcard-title">بستهٔ رسمی استیکرها</p>
         <div class="spbutton-container">
             <a class="spbutton" href="https://t.me/addstickers/Hideri1CN">Telegram CN</a>
             <a class="spbutton" href="https://t.me/addstickers/Hideri1NT">Telegram بدون متن</a>

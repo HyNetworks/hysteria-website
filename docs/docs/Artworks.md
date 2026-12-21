@@ -10,8 +10,7 @@ hide:
 <div class="spcard">
     <img class="skip-lightbox" src="/assets/artworks/stickerpack.png" alt="Sticker pack">
     <div class="spcard-content">
-        <p class="spcard-title">Our official sticker pack just dropped!</p>
-        <p class="spcard-text">Ayaha Hideri is not only here to help you bypass firewalls, but also to bring some major cute vibes to your chat.</p>
+        <p class="spcard-title">Official sticker pack</p>
         <div class="spbutton-container">
             <a class="spbutton" href="https://t.me/addstickers/Hideri1CN">Telegram CN</a>
             <a class="spbutton" href="https://t.me/addstickers/Hideri1NT">Telegram No Text</a>

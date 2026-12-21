@@ -10,8 +10,7 @@ hide:
 <div class="spcard">
     <img class="skip-lightbox" src="/assets/artworks/stickerpack.png" alt="Sticker pack">
     <div class="spcard-content">
-        <p class="spcard-title">表情包第一弹来袭！</p>
-        <p class="spcard-text">彩羽ひでり能带你飞越长城，也能为聊天增添可爱。</p>
+        <p class="spcard-title">官方表情包</p>
         <div class="spbutton-container">
             <a class="spbutton" href="https://t.me/addstickers/Hideri1CN">Telegram 中文版</a>
             <a class="spbutton" href="https://t.me/addstickers/Hideri1NT">Telegram 无字版</a>

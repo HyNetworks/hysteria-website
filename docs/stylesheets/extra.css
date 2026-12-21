@@ -100,7 +100,6 @@
 .artworks-gal {
   --gal-gap: 0.6rem;
   --gal-row-h: 20rem; /* phones: target line height before lines stretch */
-  --gal-max-h: 34rem; /* stops a lone image on its own line from blowing up */
   display: flex;
   flex-wrap: nowrap;
   gap: var(--gal-gap);
@@ -109,7 +108,6 @@
 
 .artworks-gal > * {
   flex: var(--ar) 1 calc(var(--ar) * var(--gal-row-h));
-  max-width: calc(var(--ar) * var(--gal-max-h));
   min-width: 0;
 }
 
@@ -187,9 +185,9 @@
 .spcard {
   display: flex;
   align-items: center;
-  gap: 1.6rem;
-  padding: 1.2rem 1.6rem;
-  margin: 0 0 2rem;
+  gap: 1rem;
+  padding: 0.65rem 1rem;
+  margin: 0 0 1rem;
   border-radius: 12px;
   border: 1px solid var(--md-default-fg-color--lightest);
   background: linear-gradient(135deg, rgba(255, 188, 0, 0.14), rgba(112, 117, 152, 0.14));
@@ -197,8 +195,8 @@
 
 .spcard img {
   flex: none;
-  width: 11rem;
-  height: 11rem;
+  width: 4.5rem;
+  height: 4.5rem;
   object-fit: contain;
 }
 
@@ -208,14 +206,10 @@
 }
 
 .md-typeset .spcard-title {
-  font-size: 1.2rem;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.3;
   margin: 0 0 0.4rem;
-}
-
-.md-typeset .spcard-text {
-  margin: 0 0 1rem;
 }
 
 .spbutton-container {
@@ -226,7 +220,7 @@
 
 .md-typeset .spbutton {
   display: inline-block;
-  padding: 0.45rem 0.95rem;
+  padding: 0.4rem 0.65rem;
   font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.3;
@@ -248,14 +242,27 @@
 
 @media (max-width: 44.9375em) {
   .spcard {
-    flex-direction: column;
-    text-align: center;
-    padding: 1.2rem;
-    gap: 0.8rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    padding: 0.65rem;
+    gap: 0.5rem;
+  }
+
+  .spcard img {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .spcard-content {
+    display: contents;
+  }
+
+  .md-typeset .spcard-title {
+    margin: 0;
   }
 
   .spbutton-container {
-    justify-content: center;
+    grid-column: 1 / -1;
   }
 }
 

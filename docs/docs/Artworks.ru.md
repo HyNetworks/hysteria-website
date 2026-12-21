@@ -10,8 +10,7 @@ hide:
 <div class="spcard">
     <img class="skip-lightbox" src="/assets/artworks/stickerpack.png" alt="Стикерпак">
     <div class="spcard-content">
-        <p class="spcard-title">Наш официальный стикерпак уже вышел!</p>
-        <p class="spcard-text">Аяха Хидери здесь не только для того, чтобы помочь вам обходить фаерволы, но и привнести невероятную милоту в ваши чаты.</p>
+        <p class="spcard-title">Официальный стикерпак</p>
         <div class="spbutton-container">
             <a class="spbutton" href="https://t.me/addstickers/Hideri1CN">Telegram CN</a>
             <a class="spbutton" href="https://t.me/addstickers/Hideri1NT">Telegram без текста</a>
