@@ -440,6 +440,22 @@
         "ru": "Мультипротокольный прокси-клиент",
         "fa": "کلاینت پروکسی چندپروتکلی"
       }
+    },
+    {
+      "name": "Veil",
+      "link": "https://github.com/The-Veil-Foundation/veil-macos",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "description": {
+        "en": "Native macOS client with system proxy and TUN modes",
+        "zh": "支持系统代理和 TUN 模式的原生 macOS 客户端",
+        "ru": "Нативный клиент для macOS с режимами системного прокси и TUN",
+        "fa": "کلاینت بومی macOS با پشتیبانی از پراکسی سیستم و حالت TUN"
+      }
     }
   ]
 }
