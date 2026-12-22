@@ -306,6 +306,22 @@
       }
     },
     {
+      "name": "L×Box",
+      "link": "https://github.com/Leadaxe/LxBox",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "description": {
+        "en": "VPN and proxy client for Android built on a sing-box fork",
+        "zh": "基于 sing-box 分支的 Android VPN 和代理客户端",
+        "ru": "VPN- и прокси-клиент для Android на форке sing-box",
+        "fa": "کلاینت VPN و پروکسی برای اندروید بر پایه‌ی یک انشعاب از sing-box"
+      }
+    },
+    {
       "name": "NekoBox for Android",
       "link": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
       "types": [
@@ -372,6 +388,23 @@
         "zh": "A universal proxy platform",
         "ru": "Универсальная прокси-платформа",
         "fa": "پلتفرم پروکسی جهانی"
+      }
+    },
+    {
+      "name": "Sing-Box Launcher",
+      "link": "https://github.com/Leadaxe/singbox-launcher",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "description": {
+        "en": "Desktop GUI client for sing-box on Windows and macOS",
+        "zh": "适用于 Windows 和 macOS 的 sing-box 图形客户端",
+        "ru": "Настольный GUI-клиент sing-box для Windows и macOS",
+        "fa": "کلاینت گرافیکی sing-box برای ویندوز و macOS"
       }
     },
     {
