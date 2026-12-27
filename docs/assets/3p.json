@@ -85,6 +85,23 @@
   },
   "apps": [
     {
+      "name": "ANIKA VPN",
+      "link": "https://anikavpn.com/download",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "windows",
+        "android"
+      ],
+      "description": {
+        "en": "VPN app for Android and Windows that accepts Hysteria 2 subscription links",
+        "zh": "支持 Hysteria 2 订阅链接的 Android 和 Windows VPN 应用",
+        "ru": "VPN-приложение для Android и Windows, принимает ссылки-подписки Hysteria 2",
+        "fa": "برنامهٔ VPN برای اندروید و ویندوز با پشتیبانی از لینک‌های اشتراک Hysteria 2"
+      }
+    },
+    {
       "name": "Bedlam",
       "link": "https://github.com/0xSVV/Bedlam",
       "types": [
