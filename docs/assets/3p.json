@@ -322,6 +322,22 @@
       }
     },
     {
+      "name": "Pax Connect",
+      "link": "https://paxproxy.org/en/",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "description": {
+        "en": "Open-source native macOS proxy client built on sing-box with per-app TUN routing and 2-hop chains",
+        "zh": "基于 sing-box 的开源原生 macOS 代理客户端，支持按应用 TUN 分流与两跳链式代理",
+        "ru": "Открытый нативный прокси-клиент для macOS на базе sing-box с маршрутизацией по приложениям (TUN) и 2-hop цепочками",
+        "fa": "کلاینت پروکسی بومی و متن‌باز macOS بر پایه sing-box با مسیریابی بر اساس برنامه (TUN) و زنجیره‌های دوگامی"
+      }
+    },
+    {
       "name": "Pharos Pro",
       "link": "https://apps.apple.com/app/pharos-pro/id1456610173",
       "types": [
