@@ -219,6 +219,26 @@
       }
     },
     {
+      "name": "Ghostlane",
+      "link": "https://github.com/ghostlane-project/ghostlane",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "description": {
+        "en": "Open-source app for Hysteria 2 and other protocols, with a core written in Rust",
+        "zh": "支持 Hysteria 2 及其他协议的开源客户端，核心使用 Rust 编写",
+        "ru": "Приложение с открытым кодом для Hysteria 2 и других протоколов, ядро на Rust",
+        "fa": "برنامه‌ای متن‌باز برای Hysteria 2 و پروتکل‌های دیگر، با هسته‌ای نوشته‌شده به زبان Rust"
+      }
+    },
+    {
       "name": "H UI",
       "link": "https://github.com/jonssonyan/h-ui",
       "types": [
