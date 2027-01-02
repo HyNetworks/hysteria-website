@@ -117,6 +117,24 @@
       }
     },
     {
+      "name": "Caspian-BYOC",
+      "link": "https://github.com/Iman/caspian",
+      "types": [
+        "client"
+      ],
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "description": {
+        "en": "Wi-Fi hotspot gateway that sends every connected device through your own config",
+        "zh": "Wi-Fi 热点网关，让所有接入的设备都通过您自己的配置上网",
+        "ru": "Шлюз с точкой доступа Wi-Fi: все подключённые устройства выходят в сеть через вашу конфигурацию",
+        "fa": "درگاه هات‌اسپات وای‌فای که همه دستگاه‌های متصل را با کانفیگ خودتان به اینترنت وصل می‌کند"
+      }
+    },
+    {
       "name": "Clash.Meta",
       "link": "https://github.com/MetaCubeX/Clash.Meta",
       "types": [
