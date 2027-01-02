@@ -48,7 +48,7 @@ bash <(curl -fsSL https://get.hy2.sh/)
 نصب یا به‌روزرسانی به نسخه مشخص.
 
 ```sh
-bash <(curl -fsSL https://get.hy2.sh/) --version v2.14.1
+bash <(curl -fsSL https://get.hy2.sh/) --version v2.14.2
 ```
 
 ### حذف

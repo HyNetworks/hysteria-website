@@ -4,6 +4,17 @@ hide:
   - navigation
 ---
 
+## 2.14.2
+
+- The server now notifies connected clients when it shuts down, so they can reconnect immediately after a server restart instead of waiting for the idle timeout
+- Fixed slow BBR speed ramp-up when a connection starts sending after mostly receiving, e.g. an upload right after a download
+- Fixed unnecessary memory allocations for every received packet, introduced in 2.14.0
+- Fixed a possible `sendmsg: invalid argument` error on the client after its local IP address changes (e.g. when an IPv6 temporary address rotates), introduced in 2.14.0
+- Fixed the client failing to start when [mimic](advanced/Mimic.md) is enabled and `server` is a share link (`hysteria2://` or `hy2://`)
+- Improved the accuracy of Chrome QUIC fingerprint parroting: the client no longer sends ECN marks
+- Updated quic-go to v0.67.0
+- Various dependency updates
+
 ## 2.14.1
 
 - The `direct` outbound now reuses the resolved IP address for consecutive UDP packets to the same destination. Repeated DNS lookups could send packets from the same UDP session to different IP addresses
